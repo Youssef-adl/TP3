@@ -1,0 +1,7 @@
+# Documentation PDF (non versionnee)
+*.pdf
+
+# Fichiers systeme
+Thumbs.db
+.DS_Store
+
