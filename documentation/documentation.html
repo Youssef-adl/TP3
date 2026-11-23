@@ -2,115 +2,116 @@
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
-<title>Gestion scolaire - Documentation courte</title>
+<title>Gestion scolaire - Documentation</title>
 <style>
-  @page { size: A4; margin: 11mm 12mm 13mm 12mm; }
+  @page { size: A4; margin: 14mm 14mm 15mm 14mm; }
   * { box-sizing: border-box; }
   html, body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   body {
     font-family: "Segoe UI", "Calibri", Arial, sans-serif;
-    font-size: 9.1pt;
-    line-height: 1.35;
+    font-size: 9.4pt;
+    line-height: 1.4;
     color: #1f2937;
     margin: 0;
   }
 
   .head {
-    border-top: 7px solid #2563eb;
-    padding-top: 9px;
-    margin-bottom: 8px;
-  }
-  .kicker {
-    font-size: 7.6pt;
-    letter-spacing: 1.6px;
-    text-transform: uppercase;
-    color: #2563eb;
-    font-weight: 700;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #d1d5db;
+    margin-bottom: 12px;
   }
   h1 {
-    font-size: 22pt;
-    color: #0f172a;
-    margin: 2px 0 2px 0;
-    line-height: 1.05;
+    font-size: 23pt;
+    font-weight: 600;
+    line-height: 1.1;
+    color: #111827;
+    margin: 0 0 4px 0;
+    letter-spacing: -0.2px;
   }
-  .sub { font-size: 10.2pt; color: #475569; margin-bottom: 4px; }
-  .meta { font-size: 8.2pt; color: #64748b; border-top: 1px solid #e2e8f0; padding-top: 4px; }
+  .sub {
+    font-size: 10.6pt;
+    color: #4b5563;
+    margin: 0 0 8px 0;
+  }
+  .meta {
+    font-size: 8.4pt;
+    color: #6b7280;
+  }
 
   h2 {
     font-size: 12.4pt;
-    color: #0f172a;
-    margin: 10px 0 4px 0;
-    padding-bottom: 2px;
-    border-bottom: 2px solid #2563eb;
+    font-weight: 600;
+    color: #111827;
+    margin: 12px 0 4px 0;
+    padding-bottom: 4px;
+    border-bottom: 1px solid #d1d5db;
     page-break-after: avoid;
   }
   h3 {
-    font-size: 9.6pt;
-    color: #1e3a5f;
-    margin: 7px 0 2px 0;
+    font-size: 10pt;
+    font-weight: 600;
+    color: #1f2937;
+    margin: 8px 0 4px 0;
     page-break-after: avoid;
   }
-  p { margin: 3px 0 5px 0; text-align: justify; }
-  ul { margin: 2px 0 5px 0; padding-left: 16px; }
-  li { margin: 1px 0; }
+  p { margin: 4px 0 6px 0; text-align: justify; }
+  ul { margin: 4px 0 6px 0; padding-left: 18px; }
+  li { margin: 2px 0; }
 
   code {
     font-family: "Cascadia Mono", Consolas, monospace;
-    font-size: 7.9pt;
-    background: #f1f5f9;
-    border: 1px solid #e2e8f0;
+    font-size: 8pt;
+    background: #f3f4f6;
+    border: 1px solid #e5e7eb;
     border-radius: 3px;
-    padding: 0 3px;
+    padding: 0 4px;
   }
   pre {
     font-family: "Cascadia Mono", Consolas, monospace;
-    font-size: 7.25pt;
-    line-height: 1.3;
-    background: #0f172a;
-    color: #e2e8f0;
-    padding: 6px 8px;
-    border-radius: 5px;
+    font-size: 7.3pt;
+    line-height: 1.35;
+    background: #f7f8f9;
+    color: #1f2937;
+    border: 1px solid #e0e3e7;
+    border-radius: 4px;
+    padding: 8px 12px;
     white-space: pre-wrap;
     word-break: break-word;
-    margin: 3px 0 6px 0;
+    margin: 4px 0 6px 0;
   }
-  pre .c { color: #7dd3fc; }
-  pre .o { color: #86efac; }
-  pre.light { background: #f8fafc; color: #1e293b; border: 1px solid #e2e8f0; }
+  pre .c { color: #111827; }
+  pre .o { color: #4b5563; }
 
   table {
     width: 100%;
     border-collapse: collapse;
-    font-size: 8.2pt;
-    margin: 3px 0 7px 0;
+    font-size: 8.4pt;
+    margin: 4px 0 6px 0;
   }
-  th { background: #1e3a5f; color: #fff; text-align: left; padding: 3px 5px; }
-  td { border: 1px solid #dbe3ec; padding: 3px 5px; vertical-align: top; }
-  tbody tr:nth-child(even) td { background: #f8fafc; }
+  th {
+    background: #f3f4f6;
+    color: #111827;
+    text-align: left;
+    padding: 4px 8px;
+    border: 1px solid #d1d5db;
+    font-weight: 600;
+  }
+  td {
+    border: 1px solid #e0e3e7;
+    padding: 4px 8px;
+    vertical-align: top;
+  }
   td code { background: transparent; border: none; padding: 0; }
 
-  .box {
-    background: #eff6ff;
-    border-left: 3px solid #2563eb;
-    padding: 5px 8px;
-    margin: 5px 0 7px 0;
-    font-size: 8.7pt;
-    page-break-inside: avoid;
-  }
-  .box b { color: #1e40af; }
-  .box.ok { background: #f0fdf4; border-left-color: #16a34a; }
-  .box.warn { background: #fff7ed; border-left-color: #ea580c; }
-
-  .two-col { columns: 2; column-gap: 16px; }
+  .two-col { columns: 2; column-gap: 20px; }
   .two-col ul { margin-top: 0; }
-  .inside { page-break-inside: avoid; }
-  .small { font-size: 8.2pt; color: #475569; }
+  .small { font-size: 8.4pt; color: #4b5563; }
   .foot {
     margin-top: 8px;
-    border-top: 1px solid #e2e8f0;
+    border-top: 1px solid #e0e3e7;
     padding-top: 4px;
     font-size: 7.6pt;
-    color: #94a3b8;
+    color: #9ca3af;
     text-align: center;
   }
 </style>
@@ -118,14 +119,13 @@
 <body>
 
 <div class="head">
-  <div class="kicker">TP Programmation en C &middot; GCC 16.2.0 &middot; C11</div>
   <h1>Gestion scolaire</h1>
-  <div class="sub">Documentation courte : compilation séparée, gardes d'inclusion et test</div>
-  <div class="meta">Projet <code>gestion_ecole</code> &middot; 23 novembre 2026 &middot; Livrable <code>build/gestion_scolaire.exe</code> &middot; 3 sources, 2 en-têtes</div>
+  <div class="sub">Compilation séparée, gardes d'inclusion et test</div>
+  <div class="meta">Projet gestion_ecole, 23 novembre 2026. Livrable build/gestion_scolaire.exe.</div>
 </div>
 
-<h2>1. Le projet en bref</h2>
-<p>Le programme affiche deux étudiants, calcule leur moyenne sur 20 et affiche une mention. Il est découpé en trois fichiers source et deux en-têtes. Un <b>en-tête</b> (<code>.h</code>) contient les déclarations (le « mode d'emploi ») ; un <b>source</b> (<code>.c</code>) contient le code des fonctions (le « travail »).</p>
+<h2>Le programme</h2>
+<p>Le programme affiche deux étudiants, calcule leur moyenne sur 20 et attribue une mention. Il est découpé en trois fichiers source et deux en-têtes. Un en-tête <code>.h</code> déclare les structures et les fonctions. Un source <code>.c</code> contient leur code.</p>
 
 <table>
   <thead><tr><th style="width:28%">Fichier</th><th>Rôle</th></tr></thead>
@@ -138,10 +138,10 @@
   </tbody>
 </table>
 
-<h2>2. Construire le programme en 3 étapes</h2>
+<h2>Compilation et liaison</h2>
 
-<h3>Étape 1 &mdash; Compiler chaque source séparément avec <code>-c</code></h3>
-<p><code>-c</code> traduit un seul fichier <code>.c</code> en fichier objet <code>.o</code>, sans encore relier les fichiers entre eux. Options : <code>-std=c11</code> (norme), <code>-Wall -Wextra -pedantic</code> (avertissements), <code>-Iinclude</code> (dossier des en-têtes).</p>
+<h3>1. Compiler chaque source avec <code>-c</code></h3>
+<p><code>-c</code> traduit un fichier <code>.c</code> en fichier objet <code>.o</code>, sans relier les fichiers. Les options <code>-std=c11</code>, <code>-Wall -Wextra -pedantic</code> et <code>-Iinclude</code> fixent la norme, activent les avertissements et indiquent le dossier des en-têtes.</p>
 <pre><span class="c">gcc -std=c11 -Wall -Wextra -pedantic -Iinclude -c src/main.c -o build/main.o `
     -include include/etudiant.h -include include/stats.h
 
@@ -150,43 +150,43 @@ gcc -std=c11 -Wall -Wextra -pedantic -Iinclude -c src/etudiant.c -o build/etudia
 
 gcc -std=c11 -Wall -Wextra -pedantic -Iinclude -c src/stats.c -o build/stats.o `
     -include include/stats.h</span></pre>
-<p class="small"><b>Produits :</b> <code>main.o</code> 1 936 o &middot; <code>etudiant.o</code> 1 120 o &middot; <code>stats.o</code> 1 336 o &middot; 0 avertissement.</p>
+<p class="small">Fichiers produits : <code>main.o</code> (1 936 o), <code>etudiant.o</code> (1 120 o), <code>stats.o</code> (1 336 o). Aucun avertissement.</p>
 
-<h3>Étape 2 &mdash; Imposer les en-têtes avec <code>-include</code></h3>
-<p><code>-include include/stats.h</code> agit comme si <code>#include "include/stats.h"</code> était écrit au début du source. Les déclarations sont donc toujours disponibles. Comme le source inclut déjà son en-tête, il est lu deux fois : les gardes (section 3) évitent l'erreur.</p>
+<h3>2. Imposer les en-têtes avec <code>-include</code></h3>
+<p>Le drapeau <code>-include include/stats.h</code> agit comme un <code>#include</code> placé au début du source. Les déclarations sont donc toujours disponibles. Comme le source inclut déjà son en-tête, il est lu deux fois. Les gardes empêchent l'erreur.</p>
 
-<h3>Étape 3 &mdash; Relier les objets avec l'éditeur de liens</h3>
+<h3>3. Relier les objets</h3>
+<p>L'éditeur de liens réunit les trois fichiers <code>.o</code>, vérifie que les fonctions appelées existent et produit l'exécutable.</p>
 <pre><span class="c">gcc build/main.o build/etudiant.o build/stats.o -o build/gestion_scolaire</span>
 <span class="o">Résultat : build/gestion_scolaire.exe (41 691 octets)</span></pre>
-<p>Sous Windows, l'extension <code>.exe</code> est ajoutée automatiquement. L'éditeur de liens vérifie que toutes les fonctions appelées existent bien dans les trois objets.</p>
+<p>Sous Windows, l'extension <code>.exe</code> est ajoutée automatiquement.</p>
 
-<h2>3. Les gardes d'inclusion</h2>
-<p>Une garde est une protection autour d'un en-tête : elle empêche le compilateur de lire deux fois le même fichier.</p>
-<pre class="light">#ifndef ETUDIANT_H
+<h2>Les gardes d'inclusion</h2>
+<p>Une garde protège un en-tête. Elle empêche le compilateur de le lire deux fois. Sans garde, il refuserait la deuxième lecture et afficherait <code>error: redefinition of 'struct ...'</code>.</p>
+<pre><span class="c">#ifndef ETUDIANT_H
 #define ETUDIANT_H
 /* contenu de l'en-tête */
-#endif /* ETUDIANT_H */</pre>
+#endif /* ETUDIANT_H */</span></pre>
 <ul>
-  <li><b>Première lecture :</b> <code>ETUDIANT_H</code> n'existe pas, le contenu est lu et le nom est défini.</li>
-  <li><b>Deuxième lecture :</b> le nom existe déjà, tout le contenu est ignoré.</li>
+  <li>Première lecture : <code>ETUDIANT_H</code> n'existe pas, le contenu est lu et le nom est défini.</li>
+  <li>Deuxième lecture : le nom existe déjà, tout le contenu est ignoré.</li>
 </ul>
-<p>Les noms <code>ETUDIANT_H</code> et <code>STATS_H</code> sont uniques et reprennent le nom du fichier. L'ancien <code>FICHIER_H</code> était trop général et a donc été remplacé. Vérification : après prétraitement de <code>main.c</code>, <code>struct etudiant</code> n'apparaît qu'une seule fois.</p>
-<div class="box warn"><b>Sans garde :</b> si l'en-tête est lu deux fois, le compilateur affiche <code>error: redefinition of 'struct ...'</code>.</div>
+<p>Les noms <code>ETUDIANT_H</code> et <code>STATS_H</code> sont uniques et reprennent le nom du fichier. L'ancien <code>FICHIER_H</code>, trop général, a été remplacé. Après prétraitement de <code>main.c</code>, <code>struct etudiant</code> n'apparaît qu'une seule fois.</p>
 
-<h2>4. Le code expliqué simplement</h2>
+<h2>Le code</h2>
 <div class="two-col">
 <ul>
-  <li><b><code>struct etudiant</code></b> regroupe <code>id</code>, <code>nom[32]</code> et <code>notes[4]</code> : les données d'une personne restent ensemble.</li>
-  <li><b><code>NB_NOTES_MAX</code></b> évite d'écrire 4 partout. C'est une macro, car la taille d'un tableau dans une structure doit être une constante connue à la compilation.</li>
-  <li><b>Pointeur</b> <code>struct etudiant *e</code> : évite de recopier toute la structure. Accès par <code>e-&gt;id</code>.</li>
-  <li><b>Conversion <code>float</code> &rarr; <code>double</code></b> : la structure stocke des <code>float</code>, le calcul attend des <code>double</code>. On convertit note par note dans un tableau temporaire.</li>
-  <li><b>Moyenne</b> : somme des notes dans un <code>double</code>, divisée par leur nombre.</li>
-  <li><b>Mention</b> : tests du plus grand au plus petit (16, 14, 12, 10). Sinon un 17 pourrait obtenir « Passable ».</li>
-  <li><b><code>%.2f</code></b> affiche deux décimales ; <b><code>return 0</code></b> indique que tout s'est bien passé.</li>
+  <li><code>struct etudiant</code> regroupe <code>id</code>, <code>nom[32]</code> et <code>notes[4]</code>. Les données d'une personne restent ensemble.</li>
+  <li><code>NB_NOTES_MAX</code> évite d'écrire 4 partout. C'est une macro, car la taille d'un tableau dans une structure doit être une constante connue à la compilation.</li>
+  <li>Le pointeur <code>struct etudiant *e</code> évite de recopier la structure. On accède aux champs avec <code>e-&gt;id</code>.</li>
+  <li>Conversion <code>float</code> vers <code>double</code>. La structure stocke des <code>float</code>, le calcul attend des <code>double</code>. Chaque note est convertie dans un tableau temporaire.</li>
+  <li>Moyenne. La somme des notes est stockée dans un <code>double</code>, puis divisée par leur nombre.</li>
+  <li>Mention. Les tests vont du plus grand au plus petit (16, 14, 12, 10). Un 17 obtient ainsi « Très bien », pas « Passable ».</li>
+  <li><code>%.2f</code> affiche deux décimales. <code>return 0</code> indique que le programme s'est terminé correctement.</li>
 </ul>
 </div>
 
-<h2>5. Test d'exécution</h2>
+<h2>Le test</h2>
 <pre><span class="c">&gt; .\build\gestion_scolaire.exe</span>
 <span class="o">=== Informations de l'etudiant 1 ===
 ID    : 1
@@ -202,36 +202,34 @@ Moyenne : 13.25
 Mention : Assez bien</span></pre>
 
 <table>
-  <thead><tr><th>Étudiant</th><th>Calcul</th><th>Moyenne</th><th>Mention</th><th>Correct ?</th></tr></thead>
+  <thead><tr><th>Étudiant</th><th>Calcul</th><th>Moyenne</th><th>Mention</th><th>Correct</th></tr></thead>
   <tbody>
-    <tr><td>Youssef</td><td>15,50 + 14,00 + 16,50 + 13,00 = 59 &rarr; 59 / 4</td><td>14,75</td><td>Bien</td><td>Oui</td></tr>
-    <tr><td>Yassin</td><td>12,50 + 10,00 + 19,50 + 11,00 = 53 &rarr; 53 / 4</td><td>13,25</td><td>Assez bien</td><td>Oui</td></tr>
+    <tr><td>Youssef</td><td>15,50 + 14,00 + 16,50 + 13,00 = 59, puis 59 / 4</td><td>14,75</td><td>Bien</td><td>Oui</td></tr>
+    <tr><td>Yassin</td><td>12,50 + 10,00 + 19,50 + 11,00 = 53, puis 53 / 4</td><td>13,25</td><td>Assez bien</td><td>Oui</td></tr>
   </tbody>
 </table>
-<div class="box ok"><b>Test réussi :</b> résultats conformes et code de retour <b>0</b>. Les fichiers compilés séparément sont compatibles et l'édition de liens a trouvé toutes les fonctions.</div>
+<p>Les résultats sont conformes et le code de retour vaut 0. Les objets compilés séparément sont compatibles et l'édition de liens a trouvé toutes les fonctions.</p>
 
-<h2>6. Récapitulatif des choix</h2>
+<h2>Les choix</h2>
 <table>
   <thead><tr><th style="width:30%">Choix</th><th>Pourquoi</th></tr></thead>
   <tbody>
-    <tr><td><code>-c</code> par fichier</td><td>Compiler séparément : plus rapide à reconstruire et plus facile à corriger.</td></tr>
-    <tr><td><code>-include</code></td><td>Les déclarations des en-têtes sont toujours présentes.</td></tr>
-    <tr><td>Gardes <code>ETUDIANT_H</code> / <code>STATS_H</code></td><td>Éviter la double lecture et l'erreur de redéfinition.</td></tr>
-    <tr><td><code>-Wall -Wextra -pedantic</code></td><td>Faire signaler au compilateur les erreurs et les approximations.</td></tr>
-    <tr><td>Dossier <code>build/</code></td><td>Séparer les sources des fichiers produits.</td></tr>
-    <tr><td>Pointeur pour l'affichage</td><td>Éviter une copie inutile de la structure.</td></tr>
-    <tr><td>Tests de mention décroissants</td><td>Attribuer la bonne mention dès le premier seuil atteint.</td></tr>
+    <tr><td><code>-c</code> par fichier</td><td>Chaque source est compilé seul. Une modification ne demande que la recompilation du fichier concerné.</td></tr>
+    <tr><td><code>-include</code></td><td>Les déclarations des en-têtes sont toujours disponibles.</td></tr>
+    <tr><td>Gardes <code>ETUDIANT_H</code> et <code>STATS_H</code></td><td>La double lecture d'un en-tête ne provoque pas d'erreur.</td></tr>
+    <tr><td><code>-Wall -Wextra -pedantic</code></td><td>Le compilateur signale les erreurs et les approximations.</td></tr>
+    <tr><td>Dossier <code>build/</code></td><td>Les sources restent séparées des fichiers produits.</td></tr>
+    <tr><td>Pointeur pour l'affichage</td><td>Pas de copie inutile de la structure.</td></tr>
+    <tr><td>Tests de mention décroissants</td><td>Le premier seuil atteint donne la bonne mention.</td></tr>
   </tbody>
 </table>
 
-<h2>7. Commandes utiles</h2>
+<h2>Commandes</h2>
 <pre><span class="c">powershell -NoProfile -ExecutionPolicy Bypass -File .\build.ps1   # tout reconstruire
 .\build\gestion_scolaire.exe                                      # lancer
 Write-Output "Code de retour : $LASTEXITCODE"                     # doit afficher 0</span></pre>
 
-<div class="box"><b>En une phrase :</b> on compile chaque fichier seul avec <code>-c</code>, on impose les en-têtes avec <code>-include</code>, on les protège avec des gardes, puis on relie les objets pour obtenir <code>gestion_scolaire.exe</code>.</div>
-
-<div class="foot">Documentation courte &mdash; Projet gestion_ecole &mdash; GCC 16.2.0 (MSYS2 UCRT64) &mdash; 23 novembre 2026</div>
+<div class="foot">Projet gestion_ecole. GCC 16.2.0 (MSYS2 UCRT64). 23 novembre 2026.</div>
 
 </body>
 </html>
